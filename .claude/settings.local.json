@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "Bash(backend/.venv/Scripts/python.exe -c \"import sys;print\\('py',sys.version.split\\(\\)[0]\\)\")",
+      "Bash(backend/.venv/Scripts/python.exe -m pip show bcrypt passlib)",
+      "Bash(powershell -NoProfile -Command \"\\(Test-NetConnection -ComputerName localhost -Port 5432 -InformationLevel Quiet\\)\")",
+      "Bash(powershell -NoProfile -Command \"\\(Test-NetConnection -ComputerName localhost -Port 6379 -InformationLevel Quiet\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(node scripts/validate_palette.js \"#2563eb,#0f766e,#f59e0b,#dc2626,#7c3aed\" --mode light)"
+    ]
+  }
+}
