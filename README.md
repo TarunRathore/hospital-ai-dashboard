@@ -208,4 +208,3 @@ See [`.env.example`](.env.example) for the full list. Key variables:
 ## License
 
 Private — Hospital AI Platform
-# hospital-ai-dashboard
