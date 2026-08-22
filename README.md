@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hospital AI Dashboard
 
 Production-ready foundation for a **Hospital Management + AI Automation SaaS** platform. This phase establishes modular frontend, backend, and infrastructure layers — business features are intentionally deferred.
@@ -208,3 +209,6 @@ See [`.env.example`](.env.example) for the full list. Key variables:
 ## License
 
 Private — Hospital AI Platform
+=======
+# hospital-ai-dashboard
+>>>>>>> ccc2eadf220f18734e42dc070eb01bfc63947d67
